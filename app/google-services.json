@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "839761611238",
+    "project_id": "vibetrack-16c4a",
+    "storage_bucket": "vibetrack-16c4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839761611238:android:06a3788a0b4913eeb32e27",
+        "android_client_info": {
+          "package_name": "com.example.vibetrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "839761611238-qsu87ohk0libfs7sg7mud5qv7upsi7ha.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vibetrack",
+            "certificate_hash": "6bb0b8bdce0bbde8be221ec6e7cafae6fd62dc06"
+          }
+        },
+        {
+          "client_id": "839761611238-40nsomdf1e737mobq6kvg33d62ltute0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRgRFALhuW1SujmE72X_vDHPwoKl8oA0Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "839761611238-40nsomdf1e737mobq6kvg33d62ltute0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">VibeTrack</string>
+
+    <!-- Auth -->
+    <string name="login_title">Selamat Datang</string>
+    <string name="login_subtitle">Catat mood dan energi harianmu</string>
+    <string name="register_title">Buat Akun</string>
+    <string name="register_subtitle">Mulai lacak mood harianmu</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Kata Sandi</string>
+    <string name="name_label">Nama Lengkap</string>
+    <string name="confirm_password_label">Konfirmasi Kata Sandi</string>
+    <string name="login_button">Masuk</string>
+    <string name="register_button">Daftar</string>
+    <string name="google_sign_in">Masuk dengan Google</string>
+    <string name="or_divider">atau</string>
+    <string name="no_account">Belum punya akun?  Daftar</string>
+    <string name="has_account">Sudah punya akun?  Masuk</string>
+
+    <!-- Errors -->
+    <string name="error_empty_email">Email tidak boleh kosong</string>
+    <string name="error_invalid_email">Format email tidak valid</string>
+    <string name="error_empty_password">Kata sandi tidak boleh kosong</string>
+    <string name="error_short_password">Kata sandi minimal 6 karakter</string>
+    <string name="error_empty_name">Nama tidak boleh kosong</string>
+    <string name="error_password_mismatch">Konfirmasi kata sandi tidak cocok</string>
+    <string name="error_auth_failed">Login gagal. Periksa kembali email dan kata sandi</string>
+    <string name="error_register_failed">Pendaftaran gagal. Coba lagi</string>
+
+    <!-- Quick Log -->
+    <string name="ql_mood_title">Bagaimana Perasaanmu?</string>
+    <string name="ql_energy_title">Tingkat Energi</string>
+    <string name="ql_energy_low">Rendah</string>
+    <string name="ql_energy_medium">Sedang</string>
+    <string name="ql_energy_high">Tinggi</string>
+    <string name="ql_tags_title">Tag Cepat</string>
+    <string name="ql_notes_title">Catatan</string>
+    <string name="ql_notes_hint">Ada yang ingin dicatat?</string>
+    <string name="ql_save">Simpan</string>
+    <string name="ql_saved">Log berhasil disimpan!</string>
+    <string name="ql_save_failed">Gagal menyimpan. Coba lagi.</string>
+    <string name="ql_select_mood">Pilih mood terlebih dahulu</string>
+
+    <!-- Tags -->
+    <string name="tag_kuliah">Kuliah</string>
+    <string name="tag_makan_enak">Makan Enak</string>
+    <string name="tag_tidur_kurang">Tidur Kurang</string>
+    <string name="tag_olahraga">Olahraga</string>
+    <string name="tag_tugas">Tugas</string>
+    <string name="tag_quality_time">Quality Time</string>
+    <string name="tag_lainnya">Lainnya</string>
+
+    <!-- Home -->
+    <string name="home_no_log">Kamu belum mencatat perasaanmu hari ini</string>
+    <string name="home_no_log_subtitle">Yuk, catat bagaimana harimu sekarang!</string>
+    <string name="home_streak_title">Streak</string>
+    <string name="home_streak_days">hari berturut-turut</string>
+    <string name="home_streak_zero">Belum ada streak</string>
+    <string name="home_chart_title">Tren Mood 7 Hari</string>
+
+    <!-- Motivasi -->
+    <string name="motiv_1">Kamu hebat! Terus jaga konsistensimu!</string>
+    <string name="motiv_2">Setiap hari adalah kesempatan baru untuk menjadi lebih baik</string>
+    <string name="motiv_3">Perasaanmu valid. Terima kasih sudah mencatat</string>
+    <string name="motiv_4">Mood hari ini bagian dari perjalanan. Tetap semangat!</string>
+    <string name="motiv_5">Mencatat mood adalah langkah kecil menuju hidup yang lebih mindful</string>
+
+    <!-- Insights -->
+    <string name="insights_title">Insights</string>
+    <string name="insights_energy_title">Rata-rata Energi Minggu Ini</string>
+    <string name="insights_energy_of">dari 10</string>
+    <string name="insights_best_day_title">Hari dengan Mood Terbaik</string>
+    <string name="insights_best_day_desc">Rata-rata mood tertinggi dalam seminggu</string>
+    <string name="insights_positive_tags_title">Tag Positif Teratas</string>
+    <string name="insights_positive_tags_desc">Tag yang sering muncul saat mood senang</string>
+    <string name="insights_no_data">Belum cukup data untuk dianalisis</string>
+    <string name="insights_week_energy">Energi Minggu Ini</string>
+
+    <!-- Riwayat -->
+    <string name="riwayat_title">Riwayat</string>
+    <string name="riwayat_empty">Belum ada catatan dalam 30 hari terakhir</string>
+    <string name="riwayat_energy_label">Energi</string>
+    <string name="riwayat_no_notes">Tidak ada catatan</string>
+    <string name="riwayat_detail_title">Detail Log</string>
+    <string name="riwayat_detail_tags">Tag</string>
+    <string name="riwayat_detail_notes">Catatan</string>
+    <string name="riwayat_edit">Edit</string>
+    <string name="riwayat_today">Hari ini</string>
+
+    <!-- Profil -->
+    <string name="profil_title">Profil</string>
+    <string name="profil_member_since">Bergabung sejak</string>
+    <string name="profil_edit_button">Edit Profil</string>
+    <string name="profil_logout_button">Keluar</string>
+    <string name="profil_logout_confirm">Yakin ingin keluar?</string>
+    <string name="profil_logout_yes">Ya, Keluar</string>
+    <string name="profil_logout_cancel">Batal</string>
+    <string name="profil_edit_title">Edit Profil</string>
+    <string name="profil_name_hint">Nama Lengkap</string>
+    <string name="profil_photo_hint">URL Foto Profil</string>
+    <string name="profil_bio_hint">Biodata Singkat</string>
+    <string name="profil_save">Simpan</string>
+    <string name="profil_saved">Profil berhasil diperbarui</string>
+    <string name="profil_save_failed">Gagal menyimpan profil</string>
+    <string name="profil_load_failed">Gagal memuat profil</string>
+    <string name="profil_no_bio">Belum ada biodata</string>
+
+    <!-- Toast -->
+    <string name="google_sign_in_coming_soon">Login Google akan segera tersedia</string>
+</resources>
